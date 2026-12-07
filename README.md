@@ -1,0 +1,1 @@
+# What You'd Do With Your Last $100 — Entry for make.fun bounty https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574 — $2, 6 places, max 280 chars, ends Mon 7 Dec 2026 4:02 PM UTC. See entry.txt.
